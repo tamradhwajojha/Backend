@@ -11,7 +11,7 @@ const fs = require('fs');
 
 // fs.rename("hey.text","hello.text", function(err){
 //   console.error(err);
-//   console.log("done");
+//   console.log("donee");
 // })
 
 // fs.copyFile("hello.text","./copy/chacha.txt",function(err){
